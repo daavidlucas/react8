@@ -1,0 +1,12 @@
+Coloque aqui os prints de tela do projeto, com estes nomes:
+
+  desktop.png      -> print da página Pokémons em tela cheia (computador)
+  desktop-dark.png -> print no tema escuro (opcional)
+  mobile.png       -> print em tamanho de celular
+
+Como tirar:
+  1. Abra o site no navegador.
+  2. Pressione F12 e clique no ícone de celular/tablet (modo responsivo) para o print mobile.
+  3. Use a ferramenta de recorte do Windows (Win + Shift + S) e salve a imagem aqui.
+
+Depois disso, este arquivo pode ser apagado.
